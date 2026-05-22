@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Flappy Bird | Easy + Hard Modes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <canvas id="gameCanvas" width="400" height="600"></canvas>
+        <div class="info-panel">
+            <div class="score-card"><span>🪶 SCORE</span> <span id="currentScore">0</span></div>
+            <div class="best-card"><span>🏆 BEST</span> <span id="bestScore">0</span></div>
+            <div class="mode-card"><span>⚙️ MODE</span> <span id="modeDisplay">HARD</span></div>
+            <button id="menuBtn">📋 MENU</button>
+        </div>
+        <div class="instruction">
+            🐦 SPACE / CLICK / TAP → FLAP | EASY = wide gap | HARD = narrow gap
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

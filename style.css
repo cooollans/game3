@@ -1,0 +1,100 @@
+/* FILE: style.css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    background: linear-gradient(145deg, #0a2f3a 0%, #064e3b 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', 'VT323', monospace;
+    font-weight: bold;
+}
+
+.game-container {
+    background: #00000055;
+    border-radius: 2rem;
+    padding: 1rem;
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.4), inset 0 1px 2px rgba(255, 255, 255, 0.2);
+}
+
+canvas {
+    display: block;
+    margin: 0 auto;
+    border-radius: 1.2rem;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
+
+.info-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+    background: #1e293bdd;
+    backdrop-filter: blur(6px);
+    padding: 0.5rem 1.2rem;
+    border-radius: 4rem;
+    color: #facc15;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.score-card, .best-card, .mode-card {
+    background: #0f172a;
+    padding: 0.3rem 1rem;
+    border-radius: 2rem;
+    font-size: 1.3rem;
+}
+
+.score-card span, .best-card span, .mode-card span {
+    color: #94a3b8;
+    font-size: 0.8rem;
+    margin-right: 0.3rem;
+}
+
+button {
+    background: #fbbf24;
+    border: none;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 0.9rem;
+    padding: 0.3rem 1rem;
+    border-radius: 2rem;
+    cursor: pointer;
+    color: #0f172a;
+    transition: all 0.1s ease;
+}
+
+button:hover {
+    background: #f59e0b;
+    transform: scale(0.96);
+}
+
+.instruction {
+    margin-top: 0.6rem;
+    text-align: center;
+    color: #cbd5e6;
+    background: #00000088;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0.3rem 1rem;
+    border-radius: 30px;
+    font-size: 0.75rem;
+    backdrop-filter: blur(2px);
+}
+
+@media (max-width: 500px) {
+    .score-card, .best-card, .mode-card { font-size: 1rem; padding: 0.2rem 0.7rem; }
+    .score-card span, .best-card span, .mode-card span { font-size: 0.7rem; }
+    button { font-size: 0.75rem; padding: 0.2rem 0.7rem; }
+}
